@@ -1,0 +1,1 @@
+This repository and wiki are meant to be a public resource for all DayZ server admins who are looking for ways to optimize the performance of their server.
